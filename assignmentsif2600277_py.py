@@ -209,7 +209,7 @@ def main():
                 print("\nItem Found!")
                 print("Item Code:", item["code"])
                 print("Item Name:", item["name"])
-                print("Unit Price: Rs."item["price"])
+                print("Unit Price: Rs.",item["price"])
                 print("Quantity:", item["quantity"])
 
             else:
